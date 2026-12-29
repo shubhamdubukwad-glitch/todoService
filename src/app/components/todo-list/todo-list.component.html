@@ -1,0 +1,23 @@
+<ul class="list-group" *ngIf="todoArr.length > 0 ; else notodo">
+    <li class="list-group-item d-flex justify-content-between align-items-center" *ngFor="let todo of todoArr">
+        <div>
+            <input type="checkbox" [checked]="todo.isCompleted">
+            <strong>{{todo.todoItem}}
+                <small class="badge" [ngClass]="{'badge-success':todo.isCompleted, 'badge-danger':!todo.isCompleted}">{{todo.isCompleted ? 'isCompleted' : 'notComplete'}}</small>
+            </strong>
+        </div>
+        <div>
+         <button (click)="onEditTodo(todo)" mat-mini-fab color="primary">
+            <mat-icon>edit</mat-icon>
+         </button>
+
+         <button mat-mini-fab color="warn" class="ml-2">
+            <mat-icon>delete</mat-icon>
+         </button>
+        </div>
+    </li>
+</ul>
+
+<ng-template #notodo>
+    <p class="alert alert-danger">todoItem is not yet..!!</p>
+</ng-template>

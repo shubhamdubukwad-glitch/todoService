@@ -1,0 +1,27 @@
+<!-- <div class="row">
+    <div class="col-md-4"> -->
+
+    <div class="card">
+        <div class="card-body">
+            <h1>{{isEditMode ? 'Update-Todo..!!' : 'Add-Todo..!!'}}</h1>
+            <form [formGroup]="todoForm" (ngSubmit)="onSubmitForm()">
+                <div class="form-group">
+                    <label for="todoItem">TodoItem*</label>
+                    <input type="text" class="form-control" formControlName="todoItem">
+                </div>
+
+                <div class="form-group">
+                    <label for="isCompleted">IsComplete*</label>
+                    <select type="text" class="form-control" formControlName="isCompleted">
+                        <option [ngValue]="true">yes</option>
+                         <option [ngValue]="false">no</option>
+                    </select>
+                </div>
+
+                <button *ngIf="!isEditMode" mat-raised-button color="primary" class="w-100">Add-todo</button>
+                <button *ngIf="isEditMode" mat-raised-button color="primary" class="w-100">update-todo</button>
+            </form>
+        </div>
+    </div>
+<!-- </div>
+</div> -->
