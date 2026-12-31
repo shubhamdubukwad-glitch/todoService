@@ -1,5 +1,5 @@
 <div class="card">
-    <div class="card-body">
+    <div class="card-body table-responsive">
         <table class="table table-bordered">
             <thead>
                 <tr>
@@ -20,12 +20,12 @@
                     <td>{{std.email}}</td>
                     <td>{{std.contect}}</td>
                     <td>
-                        <button mat-mini-fab color="primary">
+                        <button (click)="onEditStd(std)" mat-mini-fab color="primary">
                             <mat-icon>edit</mat-icon>
                         </button>
                     </td>
                     <td>
-                         <button mat-mini-fab color="warn">
+                         <button (click)="onDeleteStud(std.id)" mat-mini-fab color="warn">
                             <mat-icon>delete</mat-icon>
                         </button>
                     </td>

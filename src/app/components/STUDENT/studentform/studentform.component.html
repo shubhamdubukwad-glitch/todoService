@@ -1,10 +1,29 @@
 <mat-card>
     <mat-card-content>
-        <form [formGroup]="studentForm">
+        <h1>{{isEditMode ? 'Update-Student*' :'Add-Student*'}}</h1>
+        <form [formGroup]="studentForm"(ngSubmit)="onSubmit()">
             <div class="form-group">
                 <label for="fname">FNAME*</label>
-                <input type="text" class="form-control" FormControl> 
+                <input type="text" class="form-control" formControlName="fname"> 
             </div>
+
+            <div class="from-group">
+                <label for="lname">LNAME*</label>
+                <input type="text" class="form-control" formControlName="lname">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">EMAIL*</label>
+                <input type="text" class="form-control" formControlName="email">
+            </div>
+
+            <div class="form-group">
+                <label for="contect">CONTECT*</label>
+                <input type="text" class="form-control" formControlName="contect">
+            </div>
+
+            <button *ngIf="!isEditMode" mat-raised-button color="primary" class="w-100">Add-Student</button>
+            <button (click)="onUpdateStd()" type="button" *ngIf="isEditMode" mat-raised-button color="primary" class="w-100">Update-Student</button>
         </form>
     </mat-card-content>
 </mat-card>

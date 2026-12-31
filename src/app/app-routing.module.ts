@@ -3,6 +3,7 @@ import { RouterModule, Routes } from '@angular/router';
 import { TodoComponent } from './components/todo/todo.component';
 import { StudentListComponent } from './components/STUDENT/student-list/student-list.component';
 import { StdentDashbordComponent } from './components/STUDENT/stdent-dashbord/stdent-dashbord.component';
+import { PostdashbordComponent } from './components/CARDTASK/postdashbord/postdashbord.component';
 
 const routes: Routes = [
   {
@@ -17,6 +18,10 @@ const routes: Routes = [
   {
     path:'student',
     component:StdentDashbordComponent
+  },
+  {
+    path:'post',
+    component:PostdashbordComponent
   }
   
 ];

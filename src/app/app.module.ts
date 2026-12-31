@@ -18,6 +18,9 @@ import { StdentDashbordComponent } from './components/STUDENT/stdent-dashbord/st
 import { StudentformComponent } from './components/STUDENT/studentform/studentform.component';
 import { StudentListComponent } from './components/STUDENT/student-list/student-list.component';
 import { MatCardModule } from '@angular/material/card';
+import { PostdashbordComponent } from './components/CARDTASK/postdashbord/postdashbord.component';
+import { PostformComponent } from './components/CARDTASK/postform/postform.component';
+import { PostlistComponent } from './components/CARDTASK/postlist/postlist.component';
 
 @NgModule({
 
@@ -30,7 +33,10 @@ import { MatCardModule } from '@angular/material/card';
   GetConformComponent,
   StdentDashbordComponent,
   StudentformComponent,
-  StudentListComponent
+  StudentListComponent,
+  PostdashbordComponent,
+  PostformComponent,
+  PostlistComponent
 ],
   imports: [
     BrowserModule,

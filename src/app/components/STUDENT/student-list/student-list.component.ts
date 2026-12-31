@@ -8,6 +8,7 @@ import { StudentService } from '../../servise/student.service';
   styleUrls: ['./student-list.component.scss']
 })
 export class StudentListComponent implements OnInit {
+
   stdentArr: Array<Istudent> = []
   @Input() studentData!:Array<Istudent>
   constructor(
@@ -18,4 +19,11 @@ export class StudentListComponent implements OnInit {
     this.stdentArr=this.studentService.fetchStudent()
   }
 
+  onEditStd(std:Istudent){
+   this.studentService.editStudent$.next(std)
+  }
+
+  onDeleteStud(id:string){
+   this.studentService.deletestudent(id)
+  }
 }
