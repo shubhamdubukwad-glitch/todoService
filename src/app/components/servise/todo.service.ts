@@ -42,6 +42,13 @@ export class TodoService {
     this.todoArr.unshift(todo)
   }
   //update new todo..
-
+  updateTodo(UpdateTodoObj:Itodo){
+  let getIndex=this.todoArr.findIndex(t=>t.todoId===UpdateTodoObj.todoId)
+  this.todoArr[getIndex]=UpdateTodoObj
+  }
   // remove new todo ..
+  removeTodo(id:string){
+   let getIndex=this.todoArr.findIndex(t=>t.todoId===id)
+   this.todoArr.splice(getIndex,1)
+  }
 }

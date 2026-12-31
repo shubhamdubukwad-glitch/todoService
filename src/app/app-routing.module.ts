@@ -1,8 +1,8 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { TodoComponent } from './components/todo/todo.component';
-import { StudentComponent } from './components/student/student.component';
-import { PostComponent } from './components/post/post.component';
+import { StudentListComponent } from './components/STUDENT/student-list/student-list.component';
+import { StdentDashbordComponent } from './components/STUDENT/stdent-dashbord/stdent-dashbord.component';
 
 const routes: Routes = [
   {
@@ -15,13 +15,10 @@ const routes: Routes = [
     component:TodoComponent,
   },
   {
-    path:"student",
-    component:StudentComponent,
-  },
-  {
-    path:"post",
-    component:PostComponent
+    path:'student',
+    component:StdentDashbordComponent
   }
+  
 ];
 
 @NgModule({

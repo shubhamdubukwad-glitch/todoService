@@ -19,7 +19,7 @@
                 </div>
 
                 <button *ngIf="!isEditMode" mat-raised-button color="primary" class="w-100">Add-todo</button>
-                <button *ngIf="isEditMode" mat-raised-button color="primary" class="w-100">update-todo</button>
+                <button type="button" (click)="onupdateTodo()" *ngIf="isEditMode" mat-raised-button color="primary" class="w-100">update-todo</button>
             </form>
         </div>
     </div>

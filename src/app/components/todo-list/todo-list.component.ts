@@ -21,4 +21,12 @@ todoArr:Array<Itodo>=[]
   onEditTodo(todo:Itodo){
    this.__serviceData.editTodoSub$.next(todo)
   }
+
+  onRemoveTodo(id:string){
+    this.__serviceData.removeTodo(id)
+  }
+
+  onChangeUpdateTodo(todo:Itodo){
+  todo.isCompleted=!todo.isCompleted;
+  }
 }

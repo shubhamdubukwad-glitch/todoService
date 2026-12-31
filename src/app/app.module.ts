@@ -5,8 +5,6 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { TodoComponent } from './components/todo/todo.component';
 import { NavbarComponent } from './components/navbar/navbar.component';
-import { StudentComponent } from './components/student/student.component';
-import { PostComponent } from './components/post/post.component';
 import { TodoFormComponent } from './components/todo-form/todo-form.component';
 import { TodoListComponent } from './components/todo-list/todo-list.component';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
@@ -14,17 +12,26 @@ import {MatButtonModule} from '@angular/material/button';
 import {MatIconModule} from '@angular/material/icon';
 import { materialModeule } from './components/MODELS/material/material.module';
 import { ReactiveFormsModule } from '@angular/forms';
+import { MatSnackBarModule } from '@angular/material/snack-bar';
+import { GetConformComponent } from './components/get-conform/get-conform.component';
+import { StdentDashbordComponent } from './components/STUDENT/stdent-dashbord/stdent-dashbord.component';
+import { StudentformComponent } from './components/STUDENT/studentform/studentform.component';
+import { StudentListComponent } from './components/STUDENT/student-list/student-list.component';
+import { MatCardModule } from '@angular/material/card';
 
 @NgModule({
+
   declarations: [
-    AppComponent,
-    TodoComponent,
-    NavbarComponent,
-    StudentComponent,
-    PostComponent,
-    TodoFormComponent,
-    TodoListComponent
-  ],
+  AppComponent,
+  TodoComponent,
+  NavbarComponent,
+  TodoFormComponent,
+  TodoListComponent,
+  GetConformComponent,
+  StdentDashbordComponent,
+  StudentformComponent,
+  StudentListComponent
+],
   imports: [
     BrowserModule,
     AppRoutingModule,
@@ -32,7 +39,9 @@ import { ReactiveFormsModule } from '@angular/forms';
     BrowserAnimationsModule,
     MatButtonModule,
     MatIconModule,
-    ReactiveFormsModule
+    ReactiveFormsModule,
+    MatSnackBarModule,
+    MatCardModule
   ],
   providers: [],
   bootstrap: [AppComponent]

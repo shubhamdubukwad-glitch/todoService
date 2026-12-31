@@ -1,0 +1,36 @@
+<div class="card">
+    <div class="card-body">
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>SR.NO</th>
+                    <th>FNAME</th>
+                    <th>LNAME</th>
+                    <th>EMAIL</th>
+                    <th>CONTECT</th>
+                    <th>EDIT</th>
+                    <th>REMOVE</th>
+                </tr>
+            </thead>
+            <tbody >
+                <tr *ngFor="let std of stdentArr ; let i=index">
+                    <td>{{i+1}}</td>
+                    <td>{{std.fname}}</td>
+                    <td>{{std.lname}}</td>
+                    <td>{{std.email}}</td>
+                    <td>{{std.contect}}</td>
+                    <td>
+                        <button mat-mini-fab color="primary">
+                            <mat-icon>edit</mat-icon>
+                        </button>
+                    </td>
+                    <td>
+                         <button mat-mini-fab color="warn">
+                            <mat-icon>delete</mat-icon>
+                        </button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
